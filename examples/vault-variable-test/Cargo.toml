@@ -11,6 +11,6 @@ crate-type = ["cdylib"]
 [dependencies]
 anyhow = "1"
 constant_time_eq = "0.4.2"
-spin-sdk = "5.0.0"
+spin-sdk = "6.0.0"
 
 [workspace]
